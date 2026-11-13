@@ -55,14 +55,14 @@ class SkillCategory {
 
 const personalInfo = PersonalInfo(
   name: 'Luis Carlos Suárez Acosta',
-  title: 'Analista de Datos | BI | Operaciones · Fintech',
+  title: 'Soporte Técnico | APIs | Datos & BI',
   email: 'luisc.suarez@hotmail.com',
   phone: '+57 318 795 3798',
   location: 'Bogotá D.C., Colombia',
   linkedin: 'https://www.linkedin.com/in/luis-suárez',
   github: 'https://github.com/LuisSuarez89',
   availability: 'Remoto o híbrido',
-  profile: 'Ingeniero de Sistemas con 8 años de experiencia en operaciones y analítica de datos en el sector fintech. Especializado en diseño de tableros e informes con Power BI y Metabase, consultas y parametrización en SQL/PostgreSQL, y automatización de procesos operativos mediante herramientas low-code (Retool). Experiencia en soporte a integraciones API y en coordinar mejoras de proceso junto a equipos multifuncionales.',
+  profile: 'Ingeniero de Sistemas con 8 años de experiencia en operaciones fintech, soporte técnico y análisis de datos. He acompañado a clientes en integraciones de APIs REST y SOAP, desde preventa hasta postventa, realizando pruebas y validaciones con Postman. También he diseñado tableros e indicadores en Power BI y Metabase, gestionado información con SQL/PostgreSQL y automatizado procesos con Retool y herramientas low-code. Mi experiencia incluye soporte a usuarios, hardware, redes e infraestructura TI, además de coordinación de mejoras con equipos multifuncionales. Me enfoco en resolver problemas, facilitar la adopción de soluciones y comunicar información técnica con claridad.',
 );
 
 const experiences = [
