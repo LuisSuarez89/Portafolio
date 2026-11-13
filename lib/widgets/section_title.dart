@@ -9,6 +9,9 @@ class SectionTitle extends StatelessWidget {
   Widget build(BuildContext context) => Row(children: [
         Icon(icon, color: AppColors.teal),
         const SizedBox(width: 12),
-        Text(title, style: Theme.of(context).textTheme.headlineMedium),
+        Semantics(
+          header: true,
+          child: Text(title, style: Theme.of(context).textTheme.headlineMedium),
+        ),
       ]);
 }
