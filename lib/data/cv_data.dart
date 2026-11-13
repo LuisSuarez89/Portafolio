@@ -67,14 +67,14 @@ const personalInfo = PersonalInfo(
 
 const personalInfoEn = PersonalInfo(
   name: 'Luis Carlos Suárez Acosta',
-  title: 'Data Analyst | BI | Operations · Fintech',
+  title: 'Technical Support | APIs | Data & BI',
   email: 'luisc.suarez@hotmail.com',
   phone: '+57 318 795 3798',
   location: 'Bogotá D.C., Colombia',
   linkedin: 'https://www.linkedin.com/in/luis-suárez',
   github: 'https://github.com/LuisSuarez89',
   availability: 'Remote or hybrid',
-  profile: 'Systems Engineer with 8 years of experience in operations and data analytics in the fintech sector. Specialized in designing dashboards and reports with Power BI and Metabase, SQL/PostgreSQL queries and configuration, and operational process automation with low-code tools such as Retool. Experienced in supporting API integrations and coordinating process improvements with cross-functional teams.',
+  profile: 'Systems Engineer with 8 years of experience in fintech operations, technical support, and data analytics. I have supported clients with REST and SOAP API integrations from pre-sales through post-sales, performing tests and validations with Postman. I have also designed dashboards and metrics in Power BI and Metabase, managed data with SQL/PostgreSQL, and automated processes with Retool and other low-code tools. My experience includes user, hardware, network, and IT infrastructure support, as well as coordinating improvements with cross-functional teams. I focus on solving problems, facilitating solution adoption, and communicating technical information clearly.',
 );
 
 const experiences = [
